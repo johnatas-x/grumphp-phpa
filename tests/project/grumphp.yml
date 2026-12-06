@@ -1,0 +1,13 @@
+grumphp:
+  ascii: ~
+  hide_circumvention_tip: true
+  extensions:
+    - GrumphpPhpa\ExtensionLoader
+  tasks:
+    phpa:
+      path: src
+      exclude:
+        - src/does-not-exist
+      extensions:
+        - php
+        - module

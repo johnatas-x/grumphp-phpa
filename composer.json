@@ -1,28 +1,40 @@
 {
-  "name": "johnatas-x/grumphp-phpa",
-  "description": "Execute phpa in a grumphp task.",
-  "type": "library",
-  "homepage": "https://github.com/johnatas-x/grumphp-phpa",
-  "require": {
-    "phpro/grumphp": "2.27.2",
-    "rskuipers/php-assumptions": "0.9.1"
-  },
-  "authors": [
-    {
-      "name": "Johnatas",
-      "role": "Maintainer"
+    "name": "johnatas-x/grumphp-phpa",
+    "description": "GrumPHP task running PHP Assumptions (phpa) to detect weak assumptions in your code.",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "grumphp",
+        "grumphp-extension",
+        "grumphp-task",
+        "php-assumptions",
+        "phpa",
+        "static-analysis"
+    ],
+    "authors": [
+        {
+            "name": "Johnatas",
+            "role": "Maintainer"
+        }
+    ],
+    "homepage": "https://github.com/johnatas-x/grumphp-phpa",
+    "support": {
+        "issues": "https://github.com/johnatas-x/grumphp-phpa/issues",
+        "source": "https://github.com/johnatas-x/grumphp-phpa"
+    },
+    "require": {
+        "johnatas-x/php-assumptions": "^1.0",
+        "phpro/grumphp": "~2.27.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GrumphpPhpa\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "phpro/grumphp": false
+        },
+        "sort-packages": true
     }
-  ],
-  "support": {
-    "issues": "https://github.com/johnatas-x/grumphp-phpa/issues",
-    "source": "https://github.com/johnatas-x/grumphp-phpa"
-  },
-  "autoload": {
-    "psr-4": {"GrumphpPhpa\\": "src/"}
-  },
-  "config": {
-    "allow-plugins": {
-      "phpro/grumphp": true
-    }
-  }
 }

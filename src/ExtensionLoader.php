@@ -7,16 +7,15 @@ namespace GrumphpPhpa;
 use GrumPHP\Extension\ExtensionInterface;
 
 /**
- * Load extensions for grumphp.
+ * Registers the phpa task in GrumPHP.
  */
 class ExtensionLoader implements ExtensionInterface
 {
-  /**
-   * @return iterable
-   */
-  public function imports(): iterable
-  {
-    yield __DIR__ . '/../Services.yaml';
-  }
-
+    /**
+     * @return iterable<string>
+     */
+    public function imports(): iterable
+    {
+        yield __DIR__ . '/../Services.yaml';
+    }
 }
